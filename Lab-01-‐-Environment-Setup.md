@@ -16,7 +16,7 @@ In this lab, we utilized the vSphere application through the Champlain network t
 
 **Terms:**
 
-**pfSense** - According to zenarmor.com, pfSense is an operational system that acts as an free open source firewall and router for physical computers and virtual machines. pfSense also provides a plethora of features that allow for further expandability as well as less potential security vulnerabilities to arise. Today, pfSense is used all across the globe for trustworthy and heavy-duty firewall security in cloud systems.
+**pfSense** - According to zenarmor.com, pfSense is an operational system that acts as a free open source firewall and router for physical computers and virtual machines. pfSense also provides a plethora of features that allow for further expandability as well as less potential security vulnerabilities to arise. Today, pfSense is used all across the globe for trustworthy and heavy-duty firewall security in cloud systems.
 
 [Source: https://www.zenarmor.com/docs/network-security-tutorials/pfsense]
 
