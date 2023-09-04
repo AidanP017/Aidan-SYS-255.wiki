@@ -13,3 +13,13 @@ In this lab, we utilized the vSphere application through the Champlain network t
 * By right-clicking on "This PC" in File Explorer and clicking on "Properties", you can access settings for the PC as well as rename it to whatever desired, such as "wks01-yourfirstname" as done in this lab.
 * By navigating to the Ethernet settings, clicking on "Change adapter options", double-clicking on the network connection, clicking on "Properties", and double-clicking on "Internet Protocol Version 4 (TCP/IPv4)", you can assign IP addresses as well as a DNS server for this type of network connection if capable.
 
+
+**Terms:**
+
+**pfSense** - According to zenarmor.com, pfSense is an operational system that acts as an free open source firewall and router for physical computers and virtual machines. pfSense also provides a plethora of features that allow for further expandability as well as less potential security vulnerabilities to arise. Today, pfSense is used all across the globe for trustworthy and heavy-duty firewall security in cloud systems.
+
+[Source: https://www.zenarmor.com/docs/network-security-tutorials/pfsense]
+
+**RFC1918 Network** - 
+
+Azure Firewall
