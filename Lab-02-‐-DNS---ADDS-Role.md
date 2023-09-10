@@ -44,3 +44,6 @@ To promote a server to a domain controller in Server Manager, complete the follo
 * Click on "Domain Controller Options" on the lefthand side of the Wizard.
 * Enter a Directory Services Restore Mode (DSRM) password for the domain controller.
 * Click "Install" once the prerequisites check has been completed.
+
+After installing, the system will reboot and you will be prompted to log in as the domain administrator.
+
