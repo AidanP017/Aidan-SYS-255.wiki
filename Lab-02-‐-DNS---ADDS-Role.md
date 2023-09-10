@@ -85,3 +85,11 @@ To create a named domain user for an AD01 workstation, complete the following st
 * Create a password for the new user.
 * * Uncheck the box labeled "User must change password at next logon"
 * Select "Next" and then select "Finish"
+
+If desired, add this new user to the Domain Admins Group by completing the following steps:
+
+* Right-click on the new user and select "Add to a group..."
+* Enter "Domain Admins" in the box below.
+* Click on "Ok"
+
+
