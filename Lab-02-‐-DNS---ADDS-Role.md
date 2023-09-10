@@ -75,3 +75,13 @@ Finally, create a new PTR record for the fw01-yourname and ad01-yourname A recor
 * Select "Ok"
 
 
+**How to Create Named Domain Users for AD01 Workstation**
+
+To create a named domain user for an AD01 workstation, complete the following steps:
+* Select the "AD DS" tab on the lefthand side of Server Manager.
+* Right-click on your server and select "Active Directory Users and Computers"
+* Right-click on your server directory, select "New", and select "User"
+* Enter in the appropriate information, then select "Next"
+* Create a password for the new user.
+* * Uncheck the box labeled "User must change password at next logon"
+* Select "Next" and then select "Finish"
