@@ -93,3 +93,17 @@ If desired, add this new user to the Domain Admins Group by completing the follo
 * Click on "Ok"
 
 
+**How to Add the WKS01 Workstation to a New Domain**
+
+To add the WKS01 Workstation to the new domain, complete the following steps:
+* Select the Start icon on the bottom-left corner of the desktop.
+* Enter "Control Panel" and open it.
+* Select "System and Security"
+* Select "System"
+* Click on "Change settings" under "Computer Name, domain, and workgroup settings"
+* Click on "Change" to rename the computer.
+* Enter the domain name in the box below and select "Ok"
+* Enter the user name and password of the account with permission to join the domain.
+* Click on "Ok"
+
+You will then be prompted to restart the computer to apply your changes.
