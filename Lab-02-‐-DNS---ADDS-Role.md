@@ -47,3 +47,26 @@ To promote a server to a domain controller in Server Manager, complete the follo
 
 After installing, the system will reboot and you will be prompted to log in as the domain administrator.
 
+
+**How to Add a DNS Record in Windows**
+
+To add a DNS record on a Windows computer, take the following steps:
+* Click on the DNS tab on the lefthand side of Server Manager.
+* Right-click on your server and select "DNS Manager"
+* * You can also get to the DNS Manager by selecting "Tools" on the top of the Manager and selecting "DNS"
+* Locate your domain in the "Forward Lookup Zones" directory.
+* Right-click on your domain folder and select "New Host (A or AAAA)"
+* Assign the appropriate name and IP address to the new host.
+* Check the box labeled "Create associated pointer (PTR) record"
+* Click on "Add Host"
+
+Upon completion of the process, you may receive a warning saying that a PTR record can not be created due to no referenced reverse lookup zone being found. To resolve this, we will have to create a Reverse DNS record.
+
+To create a Reverse DNS record;
+* Right-click on the "Reverse Lookup Zones" directory.
+* * Select "New Zone"
+* Keep clicking on "Next" until you are asked to enter a Network ID.
+* * Enter the appropriate Network ID in the box and keep selecting "Next" until the Wizard is finished. The new zone will then be created.
+
+Finally, create a new PTR record for the fw01-yourname and ad01-yourname A records by completing the following steps:
+* 
