@@ -69,4 +69,9 @@ To create a Reverse DNS record;
 * * Enter the appropriate Network ID in the box and keep selecting "Next" until the Wizard is finished. The new zone will then be created.
 
 Finally, create a new PTR record for the fw01-yourname and ad01-yourname A records by completing the following steps:
-* 
+* Open the "Reverse Lookup Zones" directory and right-click in the directory.
+* * Select "New Pointer (PTR)..."
+* Type in the appropriate Host IP address and browse for the directory of your domain in the "Forward Lookup Zones" directory.
+* Select "Ok"
+
+
