@@ -30,4 +30,4 @@ To install the ADDS Role on a Windows computer, follow the below steps:
 * Click on "Confirmation" on the lefthand side of the Wizard.
 * Check the box labeled "Restart the destination server automatically if required"
 * * Select "Yes" in the pop-up box.
-* 
+* Click on "Install" at the bottom of the Wizard.
