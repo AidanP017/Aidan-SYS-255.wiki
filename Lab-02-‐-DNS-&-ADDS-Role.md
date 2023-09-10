@@ -89,7 +89,7 @@ To create a named domain user for an AD01 workstation, complete the following st
 If desired, add this new user to the Domain Admins Group by completing the following steps:
 
 * Right-click on the new user and select "Add to a group..."
-* Enter "Domain Admins" in the box below.
+* If desired, enter "Domain Admins" in the box below.
 * Click on "Ok"
 
 
