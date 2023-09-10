@@ -15,3 +15,19 @@ To change a PC Name on a Windows computer, simply take the following steps:
 Upon completing these steps, your computer will prompt you to restart the system in order to save your changes. Once you restart your computer, you will be able to see your new name for your PC configured.
 
 
+**How to Install the ADDS Role in Windows**
+
+To install the ADDS Role on a Windows computer, follow the below steps:
+* Open the Start menu on the bottom-left corner of the desktop.
+* Type "Server Manager" and open it.
+* Click on "Local Server" on the lefthand side of the Manager.
+* Click on "Manage" on the top of the Manager.
+* Click on "Add Roles and Features"
+* * You will be directed to a Wizard.
+* Click on "Server Roles" on the lefthand side of the Wizard.
+* Check the box next to "Active Directory Domain Services"
+* * In the tab, click on the box labeled "Add Features"
+* Click on "Confirmation" on the lefthand side of the Wizard.
+* Check the box labeled "Restart the destination server automatically if required"
+* * Select "Yes" in the pop-up box.
+* 
