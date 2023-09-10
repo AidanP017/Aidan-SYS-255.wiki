@@ -34,3 +34,13 @@ To install the ADDS Role on a Windows computer, follow the below steps:
 * Click on "Close" once the installation is complete.
 
 
+**How to Promote a Server to a Domain Controller**
+
+To promote a server to a domain controller in Server Manager, complete the following steps:
+* Click on the Notification icon (the flag) at the top of the Manager.
+* If you have already set up your server, you should see a notification asking for Post-deployment configuration.
+* * Select "Promote this server to a domain controller"
+* Select "Add a new forest" in the Wizard and assign a root domain name for the forest.
+* Click on "Domain Controller Options" on the lefthand side of the Wizard.
+* Enter a Directory Services Restore Mode (DSRM) password for the domain controller.
+* Click "Install" once the prerequisites check has been completed.
