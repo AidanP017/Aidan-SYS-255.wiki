@@ -11,4 +11,7 @@ In this lab, we configured the operating system of CentOS and ensured its usabil
 * Type in the DNS server(s) under _IPv4 Configuration_ > _DNS servers_.
 * Type in your domain under _IPv4 Configuration_ > _Search domains_.
 * Move your cursor to the bottom of the "Edit Connection" tab and select "OK"
-
+* Move your cursor and select "Back"
+* On the NetworkManager TUI, select "Set system hostname"
+* Enter the hostname as desired and press the Enter key.
+* Move the cursor and select "Quit" to leave the Manager.
