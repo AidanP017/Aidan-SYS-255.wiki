@@ -15,3 +15,5 @@ In this lab, we configured the operating system of CentOS and ensured its usabil
 * On the NetworkManager TUI, select "Set system hostname"
 * Enter the hostname as desired and press the Enter key.
 * Move the cursor and select "Quit" to leave the Manager.
+* Back in the command line, enter the command _systemctl restart network_. This will restart the system as well as apply all of the above configurations that you established.
+* Enter the command _ifconfig_. This should show you your updated network information that includes your above configurations.
