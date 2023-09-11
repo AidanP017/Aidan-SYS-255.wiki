@@ -2,3 +2,13 @@
 
 In this lab, we configured the operating system of CentOS and ensured its usability in the growing enterprise.
 
+* Enter _nmtui_
+* Select "Edit a connection"
+* Select "ens192"
+* Set the IPv4 Configuration to "Manual"
+* Type in the IP addresses and associated netmask under _IPv4 Configuration_ > _Addresses_.
+* Type in the default gateway under _IPv4 Configuration_ > _Gateway_.
+* Type in the DNS server(s) under _IPv4 Configuration_ > _DNS servers_.
+* Type in your domain under _IPv4 Configuration_ > _Search domains_.
+* Move your cursor to the bottom of the "Edit Connection" tab and select "OK"
+
