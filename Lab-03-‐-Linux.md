@@ -22,3 +22,14 @@ To edit the network connections using the NMTUI, take the following steps:
 * Move the cursor and select "Quit" to leave the Manager.
 * Back in the command line, enter the command **_systemctl restart network_**. This will restart the system as well as apply all of the above configurations that you established.
 * Enter the command **_ifconfig_**. This should show you your updated network information that includes your above configurations.
+
+
+**How to Add a Privileged User in the CentOS Command Line**
+
+To add a privileged user in the CentOS command line, complete the following steps:
+
+* Enter the command _**useradd "your first name"**_
+* Enter the command _**passwd "your first name"**_
+* Enter the new password for the new user and confirm the password.
+* Enter the command _**usermod -aG wheel "your first name"**_
+* Type _**exit**_. You should now be able to log in with the new privileged user's credentials.
