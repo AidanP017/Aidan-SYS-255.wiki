@@ -2,6 +2,11 @@
 
 In this lab, we configured the operating system of CentOS and ensured its usability in the growing enterprise.
 
+
+**How to Edit Network Connections Using the NMTUI**
+
+To edit the network connections using the NMTUI, take the following steps:
+
 * Enter **_nmtui_**
 * Select "Edit a connection"
 * Select "ens192"
