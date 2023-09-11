@@ -107,3 +107,12 @@ To add the WKS01 Workstation to the new domain, complete the following steps:
 * Click on "Ok"
 
 You will then be prompted to restart the computer to apply your changes.
+
+
+**Commands**
+
+* nslookup ip_address --- Performs a reverse DNS query.
+* nslookup fw01-your_name --- Performs a query based on the hostname.
+* nslookup your_name.local --- Performs a search for the domain's DNS server.
+* whoami --- Indicates that you are logged in as a certain user/domain user.
+* hostname --- Identifies the name of the workstation.
