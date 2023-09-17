@@ -56,7 +56,7 @@ Once you are logged in, you can view a list of DHCP01's ten most recent commands
 * _ls_ --- Lists the contents of the current directory.
 * _cd ..._ --- Navigates to the parent directory.
 * _ls -l_ --- Shows a list of files and directories.
-* mkdir --- Creates a new directory.
+* _mkdir_ --- Creates a new directory.
 * _yum install -y tree_ --- Installs a "tree" package (with administrative privileges).
-* groups --- Shows the groups in which a user has been assigned.
+* _groups_ --- Shows the groups in which a user has been assigned.
 * _sudo -i_ --- Allows a user to extend the time in which they are a root user.
