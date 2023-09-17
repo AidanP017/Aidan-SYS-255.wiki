@@ -40,7 +40,7 @@ To add a privileged user in the CentOS command line, complete the following step
 To access DHCP01 remotely from WKS01, take the following steps:
 
 * In WKS01, open Windows Powershell as a non-administrative user.
-* Enter the command _ssh <yourname>@dhcp01-<yourname>_.
+* Enter the command _ssh "yourname"@dhcp01-"yourname"_.
 * Upon asking you to continue connecting, type yes.
 * Enter your DHCP01 password.
 
@@ -49,3 +49,14 @@ You should now be logged into the DHCP01 client remotely through WKS01.
 Once you are logged in, you can view a list of DHCP01's ten most recent commands by _typing history | head -n 10_. You can also view hidden files by typing _ls -la ~_.
 
 
+**Important Commands:**
+
+_pwd_ --- Shows the present working directory.
+_cd /home_ --- Navigates to the home directory.
+_ls_ --- Lists the contents of the current directory.
+_cd ..._ --- Navigates to the parent directory.
+_ls -l_ --- Shows a list of files and directories.
+mkdir --- Creates a new directory.
+_yum install -y tree_ --- Installs a "tree" package (with administrative privileges).
+groups --- Shows the groups in which a user has been assigned.
+_sudo -i_ --- Allows a user to extend the time in which they are a root user.
