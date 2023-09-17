@@ -33,3 +33,19 @@ To add a privileged user in the CentOS command line, complete the following step
 * Enter the new password for the new user and confirm the password.
 * Enter the command _**usermod -aG wheel "your first name"**_
 * Type _**exit**_. You should now be able to log in with the new privileged user's credentials.
+
+
+**How to Access DHCP01 Remotely from WKS01**
+
+To access DHCP01 remotely from WKS01, take the following steps:
+
+* In WKS01, open Windows Powershell as a non-administrative user.
+* Enter the command _ssh <yourname>@dhcp01-<yourname>_
+* Upon asking you to continue connecting, type yes.
+* Enter your DHCP01 password.
+
+You should now be logged into the DHCP01 client remotely through WKS01.
+
+Once you are logged in, you can view a list of DHCP01's ten most recent commands by _typing history | head -n 10_. You can also view hidden files by typing _ls -la ~_.
+
+
