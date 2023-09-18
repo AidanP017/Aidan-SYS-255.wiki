@@ -26,3 +26,14 @@ Vim is one of several Linux text editors used to edit scripts and other files of
 * When you are ready to save your changes, press the Esc key and type either _:w_ (saves the file) or _:wq_ (saves the file and exits Vim).
 
 
+**How to Start and Monitor DHCP Services in DHCP01**
+
+To start and monitor DHCP Services in DHCP01, take the following steps:
+
+* Enter the command _systemctl start dhcpd_ to enable DHCP.
+* * Enter your password for administrative permission.
+* Enter the command _systemctl status dhcpd_ to view the status of DHCP. It should now say that it is active and running.
+
+In addition, to enable DHCP to start at boot, enter the command _systemctl enable dhcpd_. This is important to execute so that way the DHCP Service will always start upon boot.
+
+
