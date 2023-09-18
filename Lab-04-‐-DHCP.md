@@ -37,3 +37,14 @@ To start and monitor DHCP Services in DHCP01, take the following steps:
 In addition, to enable DHCP to start at boot, enter the command _systemctl enable dhcpd_. This is important to execute so that way the DHCP Service will always start upon boot.
 
 
+**How to Configure the Firewall to Allow Incoming DHCP Requests in DHCP01**
+
+To configure the firewall to allow incoming DHCP requests in DHCP01, take the following steps:
+
+* Gain elevated privileges using the _sudo -i_ command.
+* Enter the command _firewall-cmd --list-all_.
+* Enter the command _firewall-cmd --add-service=dhcp --permanent_ to permanently add the ports associated with DHCP.
+* Enter the command _firewall-cmd --reload_ to invoke the above change.
+* Re-enter the command _firewall-cmd --list-all_ and you should see "dhcp" next to "services".
+
+
