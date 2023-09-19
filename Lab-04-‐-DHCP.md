@@ -69,10 +69,11 @@ To change the default lease time for DHCP clients, take the following steps:
 * Open up a web browser and type the IP address into the search bar.
 * Enter the administrator credentials for your router and sign in.
 * Click on the three horizontal lines at the top right of the page.
-* In the System tab, click on "Advanced".
-* Select the Miscellaneous tab.
-* Scroll down to "RAM Disk Settings (Reboot to Apply Changes)".
-* Where it says "DHCP Leases" under "Periodic RAM Disk Data Backups", change the lease time to whatever you desire.
+* In the Services tab, click on "DCHP Server".
+* Scroll down to "Other Options".
+* Where it says "Default lease time", change the lease time to whatever you desire.
 * Scroll down and click Save.
-* Restart the computer to apply changes.
+* Click on the three horizontal lines again and select Diagnostics, then select Reboot.
+* Click Submit.
+* After the router reboots, open Windows Command Prompt and type _telnet "your router's IP"_.
 * Once the computer has fully restarted, open Windows Command Prompt and type _ipconfig /all_. You should now see the updated lease time in the results.
