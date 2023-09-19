@@ -68,5 +68,11 @@ To change the default lease time for DHCP clients, take the following steps:
 * Enter the command _ipconfig /all | findstr /R "Gateway"_. This will give you the IP address of your router's default gateway.
 * Open up a web browser and type the IP address into the search bar.
 * Enter the administrator credentials for your router and sign in.
-* Locate your LAN interface and click on it.
-* 
+* Click on the three horizontal lines at the top right of the page.
+* In the System tab, click on "Advanced".
+* Select the Miscellaneous tab.
+* Scroll down to "RAM Disk Settings (Reboot to Apply Changes)".
+* Where it says "DHCP Leases" under "Periodic RAM Disk Data Backups", change the lease time to whatever you desire.
+* Scroll down and click Save.
+* Restart the computer to apply changes.
+* Once the computer has fully restarted, open Windows Command Prompt and type _ipconfig /all_. You should now see the updated lease time in the results.
