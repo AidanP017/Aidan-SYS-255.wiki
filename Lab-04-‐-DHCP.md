@@ -48,3 +48,25 @@ To configure the firewall to allow incoming DHCP requests in DHCP01, take the fo
 * Re-enter the command _firewall-cmd --list-all_ and you should see "dhcp" next to "services".
 
 
+**How to Release and Renew your Current DHCP**
+
+To release and renew your current DHCP, take the following steps:
+
+* Open Windows Powershell.
+* Enter the command _ipconfig /release_. This will release your IP configurations.
+* Enter the command _ipconfig /renew_. This will renew your IP configurations.
+* By entering the command _ipconfig /all_, you can view your updated IP configurations.
+
+
+**How to Change the Default Lease Time for DHCP Clients**
+
+To change the default lease time for DHCP clients, take the following steps:
+
+* Open Windows Powershell.
+* Enter the command _ipconfig /release | ipconfig /renew_.
+* Open Windows Command Prompt.
+* Enter the command _ipconfig /all | findstr /R "Gateway"_. This will give you the IP address of your router's default gateway.
+* Open up a web browser and type the IP address into the search bar.
+* Enter the administrator credentials for your router and sign in.
+* Locate your LAN interface and click on it.
+* 
