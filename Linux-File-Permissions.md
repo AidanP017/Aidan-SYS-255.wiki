@@ -24,6 +24,18 @@ Following, to add a user to the group, take the following steps:
 * Enter the command _usermod -aG "name of new group" "name of user"_.
 
 
+**How to Change the File and Directory Permissions for a User on DHCP01**
+
+To change the file and directory permissions for a user on DHCP01, take the following steps:
+
+* Make sure you are logged in as a root user.
+* Enter the _chmod_ command.
+** Following _chmod_, specify the type of read, write, and execute privileges that you wish to enable and disable for the user. Once you have done so, enter the file or directory that you wish for these privileges to apply to.
+
+The types of rwx privileges vary and can be inputed as any of the following:
+
+
+
 **Important Commands**
 
 * _su - "user"_ --- Allows you to become a user without having to log out.
