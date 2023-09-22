@@ -48,9 +48,9 @@ The types of rwx permissions vary and can be inputted as any of the following:
 
 For the full command, you will enter something along the lines of this:
 
-* chmod o+r "file"
-* chmod o-wx "file"
-* chmod o+rwx "file"
+* _chmod o+r "file"_
+* _chmod o-wx "file"_
+* _chmod o+rwx "file"_
 
 
 **Important Commands**
