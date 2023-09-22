@@ -30,10 +30,27 @@ To change the file and directory permissions for a user on DHCP01, take the foll
 
 * Make sure you are logged in as a root user.
 * Enter the _chmod_ command.
-* * Following _chmod_, specify the type of read, write, and execute privileges that you wish to enable and disable for the user. Once you have done so, enter the file or directory that you wish for these privileges to apply to.
+* * Following _chmod_, specify the type of read, write, and execute permissions that you wish to enable and disable for the user. Once you have done so, enter the file or directory that you wish for these permissions to apply to.
 
-The types of rwx privileges vary and can be inputed as any of the following:
+The types of rwx permissions vary and can be inputted as any of the following:
 
+* *r* --> Read the file's contents.
+* *w* --> Write or modify the file's contents.
+* *x* --> Execute the file.
+
+* *rw-* --> Can read, write, and modify a file.
+* *r-x* --> Can read and execute a file.
+* *r--* --> Can only read a file.
+
+* *+* --> Adds permissions for a file.
+* *-* --> Removes permissions for a file.
+* *=* --> Sets permissions to the specified values.
+
+For the full command, you will enter something along the lines of this:
+
+* chmod o+r "file"
+* chmod o-wx "file"
+* chmod o+rwx "file"
 
 
 **Important Commands**
@@ -43,4 +60,4 @@ The types of rwx privileges vary and can be inputed as any of the following:
 * _echo_ --- Repeats what you typed following the word "echo".
 ** _echo "..." > "file"_ --- Redirects the echo output and turns it into a file.
 * _chgrp "group" "directory"_ --- Changes the group ownership of a file or directory.
-* _chmod "..." "directory"_ --- Changes the read, write, and execute privileges for a user or group.
+* _chmod "..." "directory"_ --- Changes the read, write, and execute permissions for a user or group.
