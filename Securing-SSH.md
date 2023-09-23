@@ -27,3 +27,7 @@ Next, you will want to edit your SSH configuration file in order to prevent root
 
 * Type _exit_ to return to the root user.
 * Enter the command _vi /etc/ssh/sshd_config_.
+* Type the backslash symbol (/) and search for "Permit".
+* * This should take you to a line saying "#PermitRootLogin yes".
+* Delete the hash symbol (#) before the above line and type "no" in place of where "yes" is.
+* Press the esc key and type :wq! to save these changes and exit the menu.
