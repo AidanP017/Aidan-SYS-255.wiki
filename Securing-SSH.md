@@ -42,3 +42,9 @@ Finally, to ensure that root user access has indeed been disabled, locate the IP
 * * Enter your user password.
 * Type _cd /_ to return to the main directory.
 * Type _sudo ls_ to view the main directory. If you are able to view it, then the new user was set up correctly for the purposes of this assignment.
+
+Now, try to perform the same steps as the root user.
+
+* Enter the command _ssh root@"IP address"_.
+* * Type _yes_.
+* * * Once you type in the password, the root user should be denied permission and not be able to log in.
