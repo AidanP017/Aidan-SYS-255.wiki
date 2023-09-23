@@ -2,7 +2,6 @@
 
 In this assignment, we were tasked with securing SSH by disabling root user access to DHCP01.
 
-Ply02!
 
 **How to Disable Root User Access to DHCP01**
 
