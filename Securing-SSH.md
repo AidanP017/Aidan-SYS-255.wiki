@@ -25,4 +25,5 @@ To verify whether or not these changes have been applied, take the following ste
 
 Next, you will want to edit your SSH configuration file in order to prevent root access into the server. To do this, take the following steps:
 
-* 
+* Type _exit_ to return to the root user.
+* Enter the command _vi /etc/ssh/sshd_config_.
