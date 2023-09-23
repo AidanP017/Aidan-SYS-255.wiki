@@ -16,3 +16,13 @@ Once you have created a new user and set its password, you will want to configur
 * Enter the command _visudo_.
 * Scroll down until you find the section mentioning "Allows people in group wheel to run all commands".
 * Under where it says "%wheel  ALL=(ALL)        ALL", enter ""name of new user" ALL=(ALL)        ALL" to match similarly to the line above.
+* Press the esc key and type :wq! to save these changes and exit the visudo menu.
+
+To verify whether or not these changes have been applied, take the following steps:
+
+* Enter the command _su "name of new user"_.
+* Enter the command _sudo ls_ and enter your new user password.
+
+Next, you will want to edit your SSH configuration file in order to prevent root access into the server. To do this, take the following steps:
+
+* 
