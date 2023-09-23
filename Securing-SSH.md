@@ -33,3 +33,12 @@ Next, you will want to edit your SSH configuration file in order to prevent root
 * Press the esc key and type :wq! to save these changes and exit the menu.
 
 Then, we will restart the ssh service by typing _service sshd restart_.
+
+Finally, to ensure that root user access has indeed been disabled, locate the IP address for your network using the command _ifconfig_ and copy it. Next, take the following steps:
+
+* Enter the command _ssh "name of new user"@"IP address"_.
+* * Type _yes_.
+* Type _sudo ls_.
+* * Enter your user password.
+* Type _cd /_ to return to the main directory.
+* Type _sudo ls_ to view the main directory. If you are able to view it, then the new user was set up correctly for the purposes of this assignment.
