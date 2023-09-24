@@ -62,7 +62,13 @@ To release and renew your current DHCP, take the following steps:
 
 To change the default lease time for DHCP clients, take the following steps:
 
-* Open Windows Powershell.
+* In DHCP01, open the configuration file for DHCP.
+* * _vi /etc/dhcp/dhcpd.conf_
+* Below the IP range, enter the following:
+* * _default-lease-time "time in seconds";_
+* * _max-lease-time "time in seconds";_
+* Press the esc key and type _:wq!_ to leave the text editor and save these changes.
+* For added measure, in WKS01, open Windows Powershell.
 * Enter the command _ipconfig /release | ipconfig /renew_.
 * Open Windows Command Prompt.
 * Enter the command _ipconfig /all | findstr /R "Gateway"_. This will give you the IP address of your router's default gateway.
