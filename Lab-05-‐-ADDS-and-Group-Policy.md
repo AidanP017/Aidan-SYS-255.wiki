@@ -11,4 +11,6 @@ To create an organizational unit in AD01, take the following steps:
 * Select "Tools" at the top-right corner of the dashboard.
 * Select "Active Directory Users and Computers".
 * Right-click on your domain on the left-hand side and select New > Organizational Unit.
-* 
+* Assign a name to the organizational unit and click "OK".
+* * In this case, the name would be "SYS255".
+* Within this organizational unit, add sub-organizational units titled "Accounts", "Computers", and "Groups".
