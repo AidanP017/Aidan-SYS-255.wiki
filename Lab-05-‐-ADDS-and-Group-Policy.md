@@ -47,3 +47,16 @@ To assign members to the new group, take the following steps:
 * Select Add.
 * Add the users that you want to assign to the new group by typing their name in the "Enter the object names to select (examples):" box and checking their names. Then, select OK.
 * Click Apply, then click OK to save your changes.
+
+
+**How to Create and Configure a New Group Policy in AD01**
+
+To create and configure a new group policy in AD01, take the following steps:
+
+* In the Server Manager Dashboard, select Tools at the top and select Group Policy Management.
+* Navigate to the directory within Domains that is associated with SYS255.
+* Right-click on SYS255 and select "Create a GPO in this domain, and Link it here...".
+* Specify a name for the GPO and click OK.
+* Select the new GPO from SYS255.
+* Under the Security Filtering tab, add the new global security group in a manner similar to assigning members to the group earlier on.
+* 
