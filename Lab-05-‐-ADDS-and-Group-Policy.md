@@ -75,3 +75,16 @@ To nuke the recycle bin in AD01, take the following steps:
 * Right-click on the setting and click Edit.
 * Check the Enabled box.
 * Click Apply, then click OK to save your changes.
+* * Note: To verify the group policy, open Windows Powershell and enter the command _gpresult /r_ logged on as one of the user accounts created earlier.
+
+
+**How to Create a GPO in AD01 that Disables Last Logons for a Computer System**
+
+To create a GPO in AD01 that disables last logons for a computer system, take the following steps:
+
+* In the Group Policy Management settings, navigate to the Computers OU within SYS255.
+* Right-click on the Computers OU and select the option to create a GPO.
+* Name the GPO "DisableLastLogin" and select OK.
+* Add the domain computers and remove the authenticated users from the Security Filtering tab within the GPO as performed earlier.
+* Enter the Edit settings for the GPO and navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options.
+* In the right-hand tab, enable the policy that says "Interactive logon: Don't display last signed-in".
