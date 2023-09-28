@@ -14,3 +14,4 @@ To create an organizational unit in AD01, take the following steps:
 * Assign a name to the organizational unit and click "OK".
 * * In this case, the name would be "SYS255".
 * Within this organizational unit, add sub-organizational units titled "Accounts", "Computers", and "Groups".
+* * Note: In the event that you accidentally choose to protect the organizational units from accidental deletion, select the View tab and check "Advanced Features". Then, navigate to the OU's Properties > Object > Uncheck where it says "Protect object from accidental deletion".
