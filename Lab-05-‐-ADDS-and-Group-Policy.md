@@ -59,4 +59,7 @@ To create and configure a new group policy in AD01, take the following steps:
 * Specify a name for the GPO and click OK.
 * Select the new GPO from SYS255.
 * Under the Security Filtering tab, add the new global security group in a manner similar to assigning members to the group earlier on.
-* 
+* Remove the Authenticated Users from the Security Filtering tab.
+* Add the domain computers by typing "Domain Computers" into the box in Security Filtering > Add....
+* In the Delegation tab above, select "Advanced..." and deny "Apply group policy".
+* Select Apply, then select OK to save your changes.
