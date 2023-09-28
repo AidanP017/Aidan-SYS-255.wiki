@@ -63,3 +63,8 @@ To create and configure a new group policy in AD01, take the following steps:
 * Add the domain computers by typing "Domain Computers" into the box in Security Filtering > Add....
 * In the Delegation tab above, select "Advanced..." and deny "Apply group policy".
 * Select Apply, then select OK to save your changes.
+
+
+
+* Right-click on the GPO and select "Edit...".
+* 
