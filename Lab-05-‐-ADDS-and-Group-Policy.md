@@ -65,6 +65,13 @@ To create and configure a new group policy in AD01, take the following steps:
 * Select Apply, then select OK to save your changes.
 
 
+**How to Nuke the Recycle Bin in AD01**
+
+To nuke the recycle bin in AD01, take the following steps:
 
 * Right-click on the GPO and select "Edit...".
-* 
+* Navigate to User Configuration > Policies > Administrative Templates... > Desktop.
+* In the right-hand tab, locate "Remove Recycle Bin icon from desktop".
+* Right-click on the setting and click Edit.
+* Check the Enabled box.
+* Click Apply, then click OK to save your changes.
