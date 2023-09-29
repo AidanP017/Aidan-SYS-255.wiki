@@ -103,3 +103,18 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * * Domain: yourfirstname.local
 * * * Primary DNS: 8.8.8.8
 * * * Remember to uncheck "Block private networks from entering via WAN".
+
+* Configuring DNS (AD01)
+* * WKS01 should be able to ping champlain.edu via FW01 at 10.0.5.2.
+* * Change network adapter to LAN on AD01.
+* * Network & Internet Settings
+* * * Set IP Address: 10.0.5.5
+* * * Set Subnet Mask: 255.255.255.0
+* * * Set Default Gateway: 10.0.5.2 (make sure that FW01 is running)
+* * * Set DNS: 10.0.5.2
+* * Computer name should be set to ad01-yourfirstname.
+* * Reboot the system.
+* * Use a command or powershell prompt to verify the change in hostname.
+* * * Command: whoami
+* * Server Manager
+* * * 
