@@ -122,5 +122,7 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * * Promote the server to a domain controller.
 * * * Create a new forest and name it "yourfirstname.local".
 * * * Invoke DNS Manager from the DNS context menu.
-* * * * Create a new host (A) named "fw01-yourfirstname" with IP 10.0.5.2 and update the associated pointer (PTR) record.
+* * * * Create a Forward Lookup Zone by creating a new host (A) named "fw01-yourfirstname" with IP 10.0.5.2 and update the associated pointer (PTR) record.
+* * * * Create a Reverse Lookup Zone for all IPs in the 10.0.5.0/24 network by right-clicking it and selecting "New Zone...".
+* * * * Add a network ID of 10.0.5 and create a new PTR record from the A record of fw01-yourfirstname and ad01-yourfirstname.
 * * * * 
