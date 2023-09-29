@@ -104,7 +104,7 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * * Primary DNS: 8.8.8.8
 * * * Remember to uncheck "Block private networks from entering via WAN".
 
-* Configuring DNS (AD01)
+* Configuring DNS and Group Policies (AD01)
 * * WKS01 should be able to ping champlain.edu via FW01 at 10.0.5.2.
 * * Change network adapter to LAN on AD01.
 * * Network & Internet Settings
@@ -131,6 +131,9 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * Set WKS01's DNS to 10.0.5.5 (AD01's address).
 * * Ping the domain to ensure connectivity.
 * * Add WKS01 to the domain.
+* * Create Organizational Units.
+* * * Create users and groups within OUs.
+* * * Create and configure new group policies (GPOs).
 
 * Configuring DHCP (DHCP01)
 * * Edit the network settings using the NMTUI.
