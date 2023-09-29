@@ -117,4 +117,10 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * Use a command or powershell prompt to verify the change in hostname.
 * * * Command: whoami
 * * Server Manager
-* * * 
+* * * Ensure that the ADDS Role is installed.
+* * * * Add Roles and Features
+* * * Promote the server to a domain controller.
+* * * Create a new forest and name it "yourfirstname.local".
+* * * Invoke DNS Manager from the DNS context menu.
+* * * * Create a new host (A) named "fw01-yourfirstname" with IP 10.0.5.2 and update the associated pointer (PTR) record.
+* * * * 
