@@ -92,3 +92,6 @@ ________________________________________________________________________________
 
 **Next Week's Assessment**
 
+For next week's assessment, we will be required to build a subset of the Week 5 VM environment on our own within a day. In order to prepare for this, I think that the best course of action would be to review information and processes from the labs preceding Week 5, mainly:
+
+* 
