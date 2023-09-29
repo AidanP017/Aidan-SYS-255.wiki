@@ -131,3 +131,16 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * Set WKS01's DNS to 10.0.5.5 (AD01's address).
 * * Ping the domain to ensure connectivity.
 * * Add WKS01 to the domain.
+
+* Configuring DHCP (DHCP01)
+* * Edit the network settings using the NMTUI.
+* * Add a privileged user in the CentOS command line and set their password.
+* * * Commands: useradd, passwd
+* * Add a new group in the CentOS command line.
+* * * Command: groupadd
+* * Add the user to the group.
+* * * Command: usermod -aG
+* * Change a user's file and directory permissions.
+* * * Command: chmod
+* * Access DHCP01 remotely from WKS01 via SSH.
+* * 
