@@ -88,3 +88,7 @@ To create a GPO in AD01 that disables last logons for a computer system, take th
 * Add the domain computers and remove the authenticated users from the Security Filtering tab within the GPO as performed earlier.
 * Enter the Edit settings for the GPO and navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options.
 * In the right-hand tab, enable the policy that says "Interactive logon: Don't display last signed-in".
+____________________________________________________________________________________
+
+**Next Week's Assessment**
+
