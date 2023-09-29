@@ -143,4 +143,11 @@ For next week's assessment, we will be required to build a subset of the Week 5 
 * * Change a user's file and directory permissions.
 * * * Command: chmod
 * * Access DHCP01 remotely from WKS01 via SSH.
-* * 
+* * Edit text using Vim or Nano.
+* * Enable DHCP services.
+* * * Commands: systemctl start dhcpd, systemctl enable dhcpd
+* * Configure the firewall to allow incoming DHCP requests.
+* * Release and renew the current DHCP.
+* * * Commands: ipconfig /release, ipconfig /renew, ipconfig /all
+* * Change the default lease time for DHCP clients as desired.
+* * Disable root user access to DHCP as desired.
