@@ -1,6 +1,6 @@
 **Summary**
 
-In this lab, we established and configured a Windows 2019 Server Core to behave like a file server and connected the new server (FS01) using RSAT.
+In this lab, we established and configured a Windows 2019 Server Core to behave like a file server and connected the new server (FS01) using Remote Server Administration Tools (RSAT).
 
 **How to Change the Hostname of FS01**
 
@@ -47,4 +47,13 @@ To edit the DNS settings for FS01, take the following steps:
 Upon lookup, the network adapter settings should show the updated IP address and DNS settings.
 
 
-**
+**How to Add File Service Tools and File Server Resource Manager Tools in AD02**
+
+To add file service tools and file server resource manager tools in AD02, take the following steps:
+
+* Open Server Manager.
+* Select Manage > Add Roles and Features
+* Navigate to the Features tab within the wizard.
+* Locate the following directory: Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools.
+* * Make sure each of the parts of the directory are checked off or selected.
+* Navigate to the Confirmation tab and install these services.
