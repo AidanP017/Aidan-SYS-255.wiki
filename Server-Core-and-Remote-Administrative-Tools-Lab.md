@@ -17,6 +17,7 @@ After rebooting, the server configuration menu should show the updated hostname.
 
 To add an AD domain administrative user to FS01, take the following steps:
 
+* Make sure the network adapter settings for FS01 are set to LAN and not WAN. 
 * In the server configuration menu, enter the number 1 to edit the domain/workgroup settings.
 * Type _D_ for domain settings.
 * Enter the name of the domain to join.
@@ -46,3 +47,4 @@ To edit the DNS settings for FS01, take the following steps:
 Upon lookup, the network adapter settings should show the updated IP address and DNS settings.
 
 
+**
