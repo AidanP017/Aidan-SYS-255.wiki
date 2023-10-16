@@ -13,3 +13,15 @@ To change the hostname of FS01, take the following steps:
 After rebooting, the server configuration menu should show the updated hostname.
 
 
+**How to Add an AD Domain Administrative User to FS01**
+
+To add an AD domain administrative user to FS01, take the following steps:
+
+* In the server configuration menu, enter the number 1 to edit the domain/workgroup settings.
+* Type _D_ for domain settings.
+* Enter the name of the domain to join.
+* Specify an authorized domain user and enter their password when prompted.
+
+After rebooting, the server configuration menu should show that FS01 is now joined to the domain with an administrative user.
+
+
