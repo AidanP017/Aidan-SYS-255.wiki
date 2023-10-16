@@ -57,3 +57,17 @@ To add file service tools and file server resource manager tools in AD02, take t
 * Locate the following directory: Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools.
 * * Make sure each of the parts of the directory are checked off or selected.
 * Navigate to the Confirmation tab and install these services.
+
+
+**How to Add FS01 to All Servers on AD02**
+
+To add FS01 to all servers on AD02, take the following steps:
+
+* Open Server Manager.
+* Right-click on "All Servers" and select "Add Servers".
+* Type _fs_ in the Name (CN) box and select "Find Now".
+* * In the tab below, the FS01 workstation should appear.
+* Select the right arrow to the right of the tab and the FS01 workstation should show up.
+* Click OK.
+
+If done successfully, the FS01 workstation should be visible in the All Servers tab.
