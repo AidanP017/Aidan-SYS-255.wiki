@@ -25,3 +25,24 @@ To add an AD domain administrative user to FS01, take the following steps:
 After rebooting, the server configuration menu should show that FS01 is now joined to the domain with an administrative user.
 
 
+**How to Edit the IP Address and DNS Settings in FS01**
+
+To edit the IP address and DNS settings in FS01, take the following steps:
+
+* In the server configuration menu, enter the number 8 to edit the network settings.
+* Enter _1_ for the NIC Index.
+* * You should see preloaded settings for the network adapter that includes an IP address, subnet mask, default gateway, DNS, and DHCP.
+* Enter _1_ to set the network adapter address.
+* Enter _S_ to set a static IP address.
+* Enter the desired IP address.
+* Enter the appropriate subnet mask.
+* Enter the appropriate default gateway.
+
+To edit the DNS settings for FS01, take the following steps:
+
+* In the network adapter settings within the server configuration menu, enter the number 2 to edit the DNS servers.
+* Enter the appropriate DNS server.
+
+Upon lookup, the network adapter settings should show the updated IP address and DNS settings.
+
+
