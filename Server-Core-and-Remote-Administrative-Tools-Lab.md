@@ -88,4 +88,15 @@ To use RSAT to add to FS01, take the following steps:
 * Right-click on FS01 and select "File Server Resource Manager"
 
 
-**
+**How to Create a New Share on FS01**
+
+To create a new share on FS01, take the following steps:
+
+* In the Server Manager, navigate to the File and Storage Services > Shares tab.
+* Right-click in the Shares box and select "New Share..."
+* In the File share profile box, select the "SMB Share - Quick" option.
+* Select FS01 as the share location, also making sure that "Select by volume" remains selected.
+* Name the share as desired.
+* Confirm the configurations and finish the wizard.
+
+
