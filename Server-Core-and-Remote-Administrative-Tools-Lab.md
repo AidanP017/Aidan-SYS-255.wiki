@@ -71,3 +71,21 @@ To add FS01 to all servers on AD02, take the following steps:
 * Click OK.
 
 If done successfully, the FS01 workstation should be visible in the All Servers tab.
+
+
+**How To Use RSAT to Add to FS01**
+
+To use RSAT to add to FS01, take the following steps:
+
+* In the Server Manager, right-click on FS01 and select "Add Roles and Features"
+* Navigate to the Server Roles tab.
+* Select the following directory: File and Storage Services > File and iSCSI Services > File Server Resource Manager.
+* * Make sure these parts, as well as the File Server, are checked off or selected.
+* Confirm the elements and install them.
+* In FS01, run the following command to open the firewall for the File Server.
+* * _netsh advfirewall firewall set rule group="Remote File Server Resource Manager Management" new enable=yes_
+* Back on AD02, navigate to the File and Storage Services > Servers tab on the left-hand side of the Manager.
+* Right-click on FS01 and select "File Server Resource Manager"
+
+
+**
