@@ -116,4 +116,7 @@ To map a network drive with a group policy, take the following steps:
 * Select Apply and OK.
 * In the "Common" properties for the new drive, select "Run in logged-on user's security context (user policy option)" and select "Item-level targeting". 
 * Select the "Targeting..." button.
-* 
+* Select New Item > Organizational Unit.
+* Select the OU that you want to target.
+* Click OK to close the new drive properties.
+* Reboot the computer in order to fully configure the new GPO.
