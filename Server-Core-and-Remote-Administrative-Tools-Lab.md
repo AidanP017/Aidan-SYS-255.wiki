@@ -120,3 +120,4 @@ To map a network drive with a group policy, take the following steps:
 * Select the OU that you want to target.
 * Click OK to close the new drive properties.
 * Reboot the computer in order to fully configure the new GPO.
+* 
