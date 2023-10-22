@@ -100,3 +100,20 @@ To create a new share on FS01, take the following steps:
 * Confirm the configurations and finish the wizard.
 
 
+**How to Map a Network Drive With a Group Policy**
+
+To map a network drive with a group policy, take the following steps:
+
+* Open Server Manager.
+* Navigate to Tools > Group Policy Management.
+* Within your domain, create a new GPO and name it "Users - Mapped Drives".
+* On the right side, right-click on the new GPO and select Edit.
+* Navigate to User Configuration > Preferences > Windows Settings > Drive Maps.
+* Right-click on Drive Maps and select "New > Mapped Drive".
+* Specify the path to the share/folder in which you want to map a drive.
+* * In this case, \\FS01-aidan.aidan.local\Sales.
+* Select the appropriate drive letter.
+* Select Apply and OK.
+* In the "Common" properties for the new drive, select "Run in logged-on user's security context (user policy option)" and select "Item-level targeting". 
+* Select the "Targeting..." button.
+* 
