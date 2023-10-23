@@ -110,14 +110,18 @@ To map a network drive with a group policy, take the following steps:
 * On the right side, right-click on the new GPO and select Edit.
 * Navigate to User Configuration > Preferences > Windows Settings > Drive Maps.
 * Right-click on Drive Maps and select "New > Mapped Drive".
+* Select "Create" from the Action box.
 * Specify the path to the share/folder in which you want to map a drive.
 * * In this case, \\FS01-aidan.aidan.local\Sales.
 * Select the appropriate drive letter.
+* Select "Show this drive" and "Show all drives" at the bottom of the properties.
 * Select Apply and OK.
 * In the "Common" properties for the new drive, select "Run in logged-on user's security context (user policy option)" and select "Item-level targeting". 
 * Select the "Targeting..." button.
-* Select New Item > Organizational Unit.
-* Select the OU that you want to target.
+* Select New Item > Security Group.
+* Select the group that you want to target.
 * Click OK to close the new drive properties.
+* Run the _gpupdate /force_ command to update the group policy settings.
 * Reboot the computer in order to fully configure the new GPO.
-* 
+
+After the system reboots, you should be able to see the new drive mapped to your group in File Explorer > This PC.
