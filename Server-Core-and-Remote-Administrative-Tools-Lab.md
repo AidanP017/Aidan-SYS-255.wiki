@@ -124,4 +124,4 @@ To map a network drive with a group policy, take the following steps:
 * Run the _gpupdate /force_ command to update the group policy settings.
 * Reboot the computer in order to fully configure the new GPO.
 
-After the system reboots, you should be able to see the new drive mapped to your group in File Explorer > This PC.
+After the system reboots, you should be able to see the new drive mapped to your group in File Explorer > This PC. You should also be able to see that the group policy has been applied by running the _gpresult /r_ command.
