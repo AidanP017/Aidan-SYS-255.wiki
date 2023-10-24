@@ -22,3 +22,13 @@ To re-install a DHCP server, take the following steps:
 * * Make sure both DHCP and BOOTP are selected as supported types.
 * * Add the new reservation.
 * * In the Address Leases tab, the lease should be visible and indicate the IP address and name associated with your WKS02 workstation.
+* * In between all of this, you may need to release and renew the IP configurations to ensure proper updates.
+
+**How to Verify DHCP Connectivity**
+
+To verify DHCP connectivity, take the following steps:
+
+* On WKS02, log in as the same administrative user.
+* Open a command prompt or powershell line.
+* Enter the command _ipconfig /all_.
+* In the results, you should see that DHCP is enabled as well as the addresses associated with it.
