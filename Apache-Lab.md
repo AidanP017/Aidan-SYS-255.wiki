@@ -22,3 +22,47 @@ To initially setup web01, take the following steps:
 * Back in the command line, enter the command _systemctl restart network_ to restart the system and apply the above configurations.
 * Enter the command _ifconfig_ to view your updated network information that includes your above configurations.
 
+Next, add a privileged user by taking the following steps:
+
+* Enter the command _useradd "your first name"_.
+* Enter the command _passwd "your first name"_.
+* Enter the new password for the new user and confirm the password.
+* Enter the command _usermod -aG wheel "your first name"_.
+* Type exit. You should now be able to log in with the new privileged user's credentials.
+
+**How to Disable Root Access on web01**
+
+To disable root access on web01, take the following steps:
+
+* Enter the command _visudo_.
+* Locate where it says "Allows people in group wheel to run all commands".
+* Under where it says "%wheel ALL=(ALL) ALL", enter ""name of new user" ALL=(ALL) ALL" to match similarly to the line above.
+* Press the esc key and type _:wq!_ to save these changes and exit the visudo menu.
+
+To verify these changes, take the following steps:
+
+* Enter the command _su "name of new user"_.
+* Enter the command _sudo ls_ and enter your new user password.
+
+Now, you will have to edit the SSH configuration file to prevent root access into the server.
+
+* Type exit to return to the root user.
+* Enter the command _vi /etc/ssh/sshd_config_.
+* Type the backslash symbol (/) and search for "Permit".
+* * This should take you to a line saying "#PermitRootLogin yes".
+* Delete the hash symbol (#) before the above line and type "no" in place of where "yes" is.
+* Press the esc key and type _:wq!_ to save these changes and exit the menu.
+* Restart the ssh service by typing _service sshd restart_.
+
+Finally, to ensure that root user access has indeed been disabled, take the following steps:
+* Locate the IP address for your network using the command _ifconfig_ and copy it.
+* Enter the command _ssh "name of new user"@"IP address"_.
+* Type yes.
+* Type _sudo ls_.
+* Enter your user password.
+* Type _cd /_ to return to the main directory.
+* Type _sudo ls_ to view the main directory. If you are able to view it, then the new user was set up correctly.
+
+* As the root user, enter the command _ssh root@"IP address"_.
+* Type yes.
+* Once you type in the password, the root user should be denied permission and not be able to log in.
