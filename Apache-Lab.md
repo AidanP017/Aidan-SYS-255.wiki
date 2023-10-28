@@ -66,3 +66,4 @@ Finally, to ensure that root user access has indeed been disabled, take the foll
 * As the root user, enter the command _ssh root@"IP address"_.
 * Type yes.
 * Once you type in the password, the root user should be denied permission and not be able to log in.
+
