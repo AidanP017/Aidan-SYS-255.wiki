@@ -62,8 +62,23 @@ Finally, to ensure that root user access has indeed been disabled, take the foll
 * Enter your user password.
 * Type _cd /_ to return to the main directory.
 * Type _sudo ls_ to view the main directory. If you are able to view it, then the new user was set up correctly.
-
 * As the root user, enter the command _ssh root@"IP address"_.
 * Type yes.
 * Once you type in the password, the root user should be denied permission and not be able to log in.
+
+**How to Install and Configure httpd Through SSH**
+
+To install and configure httpd through SSH, take the following steps:
+
+* Enter the command _yum install httpd_.
+* * This will install the httpd package using yum.
+* Enter the following commands;
+* * _firewall-cmd --zone=public --add-port=80/tcp --permanent_
+* * _firewall-cmd --zone=public --add-port=443/tcp --permanent_
+* * * These two commands will permanently assign ports 80 and 443 to the firewall.
+* Reload the firewall using the command _sudo firewall-cmd --reload_.
+* Enable and start httpd.
+* * _systemctl enable httpd_
+* * _systemctl start httpd_
+* Enter the command _firewall-cmd --list-all to verify that the configurations have been made.
 
