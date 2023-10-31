@@ -82,3 +82,15 @@ To install and configure httpd through SSH, take the following steps:
 * * _systemctl start httpd_
 * Enter the command _firewall-cmd --list-all to verify that the configurations have been made.
 
+**How to Change the Default Welcome Page for the Apache Web Server**
+
+To change the default welcome page for the Apache web server, take the following steps:
+
+* Delete the _welcome.conf_ file associated with the welcome page for the server.
+* * _rm /etc/httpd/conf.d/welcome.conf_
+* Restart httpd.
+* * _systemctl restart httpd_
+* Create a new HTML file called _index.html_ within the _/var/www/html/ directory to replace the welcome page for the server.
+* * In my case, _echo "<h1>Welcome to Aidan's Cyber Web Server</h1>" > /var/www/html/index.html_
+* In a web browser, go to http://<web server name>.
+* * If all went well, you should be able to see the new welcome page with the message that you configured above.
