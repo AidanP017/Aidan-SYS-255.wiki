@@ -104,4 +104,4 @@ To join web01 to the domain on AD02, take the following steps:
 * * _sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd_
 * Join web01 to the domain on AD02.
 * * _realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local_
-* Using the command _realm list_, you can verify that web01 has been joined to the domain on AD02.
+* Using the command _realm list_, you can verify that web01 has been joined to the domain on AD02. web01 should also be visible in the Active Directory Users and Computers settings in Server Manager on AD02.
