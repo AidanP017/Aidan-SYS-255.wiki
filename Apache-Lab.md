@@ -92,5 +92,16 @@ To change the default welcome page for the Apache web server, take the following
 * * _systemctl restart httpd_
 * Create a new HTML file called _index.html_ within the _/var/www/html/ directory to replace the welcome page for the server.
 * * In my case, _echo "<h1>Welcome to Aidan's Cyber Web Server</h1>" > /var/www/html/index.html_
-* In a web browser, go to http://<web server name>.
+* In a web browser, go to http://"web server name".
 * * If all went well, you should be able to see the new welcome page with the message that you configured above.
+
+
+**How to Join web01 to the Domain on AD02**
+
+To join web01 to the domain on AD02, take the following steps:
+
+* Install realmd.
+* * _sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd_
+* Join web01 to the domain on AD02.
+* * _realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local_
+* Using the command _realm list_, you can verify that web01 has been joined to the domain on AD02.
