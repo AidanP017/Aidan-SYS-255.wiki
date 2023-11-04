@@ -35,3 +35,13 @@ _vi "name for script".sh_
 
 To invoke the script, enter the command _bash "name of script"_
 
+**Working With a Parsing Script**
+
+To start, enter the following command to view the permissions associated with the following directories:
+
+_ls -l /etc/passwd /etc/group
+
+To parse both of the files associated with these directories, enter the following command:
+
+_awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group_
+_awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/passwd_
