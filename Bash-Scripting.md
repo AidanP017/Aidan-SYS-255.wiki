@@ -90,6 +90,7 @@ read SUBNET
 
 
 for IP in $(seq 1 10); do
+        
         ping -c 1 $SUBNET.$IP
 
 done
