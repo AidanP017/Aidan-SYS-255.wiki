@@ -65,3 +65,27 @@ Next, create a directory that can be illustrated using the _tree_ command.
 * For example, _mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2_
 
 Finally, enter the command _tree bashstuff/ to view the directory in a breakdown.
+
+**Loops**
+
+* To establish a sequence of loops, first enter the command _seq 1 10_
+* Next, type the following: _for i in $(seq 1 10); do echo num:$i; done_
+* * The text here will be converted into a script called loop.sh
+* Create a script called loop.sh and edit it to include the text from above as well as any other appropriate formatting elements.
+* Enter the command _cat loop.sh_ to view the contents of the script.
+* Enter the command _bash loop.sh_ to invoke the script.
+
+To create a script that pings IP addresses associated with the loops above, take the following steps:
+
+* Create a script called _pingsweeper.sh_ and edit it with the following format.
+___________________________________________________________________________________
+#!/bin/bash
+#Simple Pingsweep Script
+
+echo "Please enter the subnet:"
+read SUBNET
+
+for IP in $(seq 1 10); do
+        ping -c 1 $SUBNET.$IP
+done
+___________________________________________________________________________________
