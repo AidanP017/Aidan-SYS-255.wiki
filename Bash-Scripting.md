@@ -89,3 +89,7 @@ for IP in $(seq 1 10); do
         ping -c 1 $SUBNET.$IP
 done
 ___________________________________________________________________________________
+
+* Run the command _chmod +x pingsweeper.sh_ to make the script executable.
+* Finally, run the command _bash pingsweeper.sh_ or _./pingsweeper.sh_ to execute the script.
+
