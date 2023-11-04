@@ -106,3 +106,14 @@ for IP in $(seq 1 8); do
         nslookup $SUBNET.$IP
 done
 ___________________________________________________________________________________
+
+* Lastly, for a script to execute a nmap---say named nmap.sh---edit it with the following format and repeat the same steps as with the previous scripts.
+___________________________________________________________________________________
+#!/bin/bash
+nmap -sT 10.0.5.0/24 -p 21 -oG nmap
+cat nmap | grep open > nmap1
+cat nmap1 | cut -f2 -d":" | cut -f1 -d"(" > nmap2
+For name in $(cat nmap2);do
+nmap -sV -p 21 $name
+done
+___________________________________________________________________________________
