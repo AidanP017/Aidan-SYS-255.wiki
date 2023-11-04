@@ -54,3 +54,14 @@ By running the following command, you should be able to see the group wheel as w
 
 * _awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group | grep wheel_
 
+**Brace Expansion**
+
+To start, install the tree package if not already installed by running the following command with root privileges.
+
+* _yum install tree_
+
+Next, create a directory that can be illustrated using the _tree_ command.
+
+* For example, _mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2_
+
+Finally, enter the command _tree bashstuff/ to view the directory in a breakdown.
