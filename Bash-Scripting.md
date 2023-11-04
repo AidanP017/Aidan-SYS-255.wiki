@@ -8,5 +8,9 @@ On wks02, run the following command to verify the user account currently logged 
 
 _Write-Host ; Write-Host "who is logged in atm?" ; whoami ; Write-Host ; echo "which OS is this on atm?" ; hostname ; Write-Host_
 
-Next, run an SSH session in wks02 to web01 and give yourself root privileges.
+Next, run an SSH session in wks02 to web01 and give yourself root privileges. Then, run the following command to identify the version of the bash installed and where its program resides:
+
+_echo ; echo "What is the version of BASH atm?" ; bash -version | grep version ; echo ; echo "Where is BASH's file path?" ; which bash ; echo_
+
+An important note, you can also run the command _echo $PATH_ which tells the Bash interpreter which directories to scan for applications that correspond to your command. Further, all environment variables can be viewed by running the _env_ command.
 
