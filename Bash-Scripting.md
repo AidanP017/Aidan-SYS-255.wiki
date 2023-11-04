@@ -94,3 +94,15 @@ ________________________________________________________________________________
 * Finally, run the command _bash pingsweeper.sh_ or _./pingsweeper.sh_ to execute the script.
 * * Remember to enter the appropriate subnet, such as 192.168.4, to ensure that the script executes.
 
+* For a script to run a nslookup of DNS records---say named nslookup.sh---edit it with the following format and repeat the same steps as with the ping script.
+___________________________________________________________________________________
+#!/bin/bash
+#Simple nslookup Script
+
+echo "Please enter the subnet:"
+read SUBNET
+
+for IP in $(seq 1 8); do
+        nslookup $SUBNET.$IP
+done
+___________________________________________________________________________________
