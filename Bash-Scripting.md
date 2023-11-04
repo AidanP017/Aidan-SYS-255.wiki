@@ -92,4 +92,5 @@ ________________________________________________________________________________
 
 * Run the command _chmod +x pingsweeper.sh_ to make the script executable.
 * Finally, run the command _bash pingsweeper.sh_ or _./pingsweeper.sh_ to execute the script.
+* * Remember to enter the appropriate subnet, such as 192.168.4, to ensure that the script executes.
 
