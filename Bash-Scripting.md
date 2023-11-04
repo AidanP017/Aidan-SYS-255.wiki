@@ -46,3 +46,11 @@ To parse both of the files associated with these directories, enter the followin
 * _awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group_
 * _awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/passwd_
 
+To add users, or entries, to the group wheel, enter the following command:
+
+* _sudo usermod -aG wheel "name of user"_
+
+By running the following command, you should be able to see the group wheel as well as the members a part of it.
+
+* _awk -F '[:}' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group | grep wheel_
+
