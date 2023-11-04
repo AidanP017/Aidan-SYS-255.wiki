@@ -12,5 +12,8 @@ Next, run an SSH session in wks02 to web01 and give yourself root privileges. Th
 
 _echo ; echo "What is the version of BASH atm?" ; bash -version | grep version ; echo ; echo "Where is BASH's file path?" ; which bash ; echo_
 
-An important note, you can also run the command _echo $PATH_ which tells the Bash interpreter which directories to scan for applications that correspond to your command. Further, all environment variables can be viewed by running the _env_ command.
-
+* An important note, you can also run the command _echo $PATH_ which tells the Bash interpreter which directories to scan for applications that correspond to your command. Further, all environment variables can be viewed by running the _env_ command.
+* Another important note, you can also modify paths that involve two criteria.
+* * To modify a path for all users, you would modify a file in /etc.
+* * To modify the user's specific environment, you would modify the configurations found in the home directory.
+* * * Those files would be .bash_profile and .bashrc
