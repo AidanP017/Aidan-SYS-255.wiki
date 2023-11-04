@@ -103,13 +103,19 @@ ________________________________________________________________________________
 * For a script to run a nslookup of DNS records---say named nslookup.sh---edit it with the following format and repeat the same steps as with the ping script.
 ___________________________________________________________________________________
 #!/bin/bash
+
 #Simple nslookup Script
 
+
 echo "Please enter the subnet:"
+
 read SUBNET
 
+
 for IP in $(seq 1 8); do
-        nslookup $SUBNET.$IP
+ 
+       nslookup $SUBNET.$IP
+
 done
 ___________________________________________________________________________________
 
