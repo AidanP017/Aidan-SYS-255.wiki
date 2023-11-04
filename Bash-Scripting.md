@@ -17,3 +17,19 @@ _echo ; echo "What is the version of BASH atm?" ; bash -version | grep version ;
 * * To modify a path for all users, you would modify a file in /etc.
 * * To modify the user's specific environment, you would modify the configurations found in the home directory.
 * * * Those files would be .bash_profile and .bashrc
+* * * These files are commonly hidden but can be seen by running the _ls -la_ command.
+
+To create a bash script, enter one of the following commands based on the desired text editor:
+
+_nano "name for script".sh_
+_vi "name for script".sh_
+
+* The first line for every bash script is _#!/bin/bash_
+* The following lines will indicate what the next commands do.
+* * Say, _# My Hello, World! script_
+* The last command will use the _echo_ command.
+* * Say, _echo "Hello, World!"_
+
+To save a bash script edited in Nano, press the following keys: ctrl + shift + ^ + X
+To save a bash script edited in Vim, press the following keys: esc + :wq!
+
