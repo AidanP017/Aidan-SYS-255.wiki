@@ -33,3 +33,5 @@ _vi "name for script".sh_
 * To save a bash script edited in Nano, press the following keys: ctrl + shift + ^ + X
 * To save a bash script edited in Vim, press the following keys: esc + :wq!
 
+To invoke the script, enter the command _bash "name of script"_
+
