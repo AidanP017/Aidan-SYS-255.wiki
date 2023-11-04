@@ -80,13 +80,18 @@ To create a script that pings IP addresses associated with the loops above, take
 * Create a script called _pingsweeper.sh_ and edit it with the following format.
 ___________________________________________________________________________________
 #!/bin/bash
+
 #Simple Pingsweep Script
 
+
 echo "Please enter the subnet:"
+
 read SUBNET
+
 
 for IP in $(seq 1 10); do
         ping -c 1 $SUBNET.$IP
+
 done
 ___________________________________________________________________________________
 
