@@ -30,6 +30,6 @@ _vi "name for script".sh_
 * The last command will use the _echo_ command.
 * * Say, _echo "Hello, World!"_
 
-To save a bash script edited in Nano, press the following keys: ctrl + shift + ^ + X
-To save a bash script edited in Vim, press the following keys: esc + :wq!
+* To save a bash script edited in Nano, press the following keys: ctrl + shift + ^ + X
+* To save a bash script edited in Vim, press the following keys: esc + :wq!
 
