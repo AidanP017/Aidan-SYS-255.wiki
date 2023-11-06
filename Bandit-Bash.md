@@ -10,10 +10,15 @@ The purpose of this bash file is to acknowledge what user is active on which com
 * Open Notepad and create a file named datetime.cmd with the following syntax:
 _________________________________________________________________________________________________________________________________________________________
 @echo off
+
 for /F "tokens=2" %%d in ('date /t') do set mydate=%%d
+
 set myuser=%username%
+
 set myhost=%computername%
+
 set mytime=%time%
+
 echo You guessed it, %myuser% is on %myhost% currently at %mydate% : %mytime%
 _________________________________________________________________________________________________________________________________________________________
 * The above syntax will create a bash script that displays the active user, computer name, and current date and time.
