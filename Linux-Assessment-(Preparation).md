@@ -9,6 +9,14 @@
 * * * _systemctl restart apache2_
 * * Enable the Apache Rewrite module using the following command:
 * * * _sudo a2enmod rewrite_
+* * Navigate to the /var/www directory using the following command:
+* * * _cd /var/www_
+* * Download the latest stable release of Dokuwiki using the following command:
+* * * _sudo wget https://download.dokuwiki.org/src/dokuwiki/dokuwiki-stable.tgz_
+* * Uncompress the package using the following command:
+* * * _sudo tar xvf dokuwiki-stable.tgz_
+* * Move the package to this location using the following command:
+* * * _sudo mv dokuwiki-*/ dokuwiki_
 * * 
 * Configure hosts, IP addresses, and other network information accordingly with an IP under .11.
 * Join blog01 to the AD domain.
