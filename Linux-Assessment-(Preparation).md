@@ -17,6 +17,12 @@
 * * * _sudo tar xvf dokuwiki-stable.tgz_
 * * Move the package to this location using the following command:
 * * * _sudo mv dokuwiki-*/ dokuwiki_
+* * Change the permissions of this directory using the following command:
+* * * _sudo chown -R www-data:www-data /var/www/dokuwiki_
+* * Change the document root in Apache to point to /var/www/dokuwiki using one of the following command:
+* * * _sudo vim /etc/apache2/sites-enabled/000*.conf_
+* * * _sudo nano /etc/apache2/sites-enabled/000*.conf_
+* * Replace "DocumentRoot /var/www/html" with "DocumentRoot /var/www/dokuwiki"
 * * 
 * Configure hosts, IP addresses, and other network information accordingly with an IP under .11.
 * Join blog01 to the AD domain.
