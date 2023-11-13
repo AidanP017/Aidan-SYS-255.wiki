@@ -1,6 +1,6 @@
 **Objectives**
 
-* Install a constant management software of your choice on blog01.
+* Install a constant management software of your choice on blog01 (https://www.dokuwiki.org/install:ubuntu).
 * * Update and upgrade Ubuntu using the following command:
 * * * _sudo apt-get update && sudo apt-get upgrade_
 * * Install Apache2 and PHP using the following command:
