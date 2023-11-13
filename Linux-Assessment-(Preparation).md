@@ -27,6 +27,12 @@
 * * * _sudo vim /etc/apache2/apache2.conf_
 * * * _sudo nano /etc/apache2/apache2.conf_
 * * * * Under the directory /var/www/, replace "AllowOverride None" with "AllowOverride All"
+* * Restart the Apache2 service using the following command:
+* * * _sudo service apache2 restart_
+* * Open up a browser and visit http://IP-address-of-your-server/install.php to initially configure your Dokuwiki server.
+* * * Establish a server name, superuser name, password, and the type of wiki that it will be recognized as.
+* * Delete the install.php file after finishing configuring Dokuwiki using the following command:
+* * * _sudo rm /var/www/dokuwiki/install.php_
 * * 
 * Configure hosts, IP addresses, and other network information accordingly with an IP under .11.
 * Join blog01 to the AD domain.
