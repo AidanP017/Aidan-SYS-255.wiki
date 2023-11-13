@@ -19,10 +19,14 @@
 * * * _sudo mv dokuwiki-*/ dokuwiki_
 * * Change the permissions of this directory using the following command:
 * * * _sudo chown -R www-data:www-data /var/www/dokuwiki_
-* * Change the document root in Apache to point to /var/www/dokuwiki using one of the following command:
+* * Change the document root in Apache to point to /var/www/dokuwiki using one of the following commands:
 * * * _sudo vim /etc/apache2/sites-enabled/000*.conf_
 * * * _sudo nano /etc/apache2/sites-enabled/000*.conf_
-* * Replace "DocumentRoot /var/www/html" with "DocumentRoot /var/www/dokuwiki"
+* * * * Replace "DocumentRoot /var/www/html" with "DocumentRoot /var/www/dokuwiki"
+* * Change the AllowOverrides setting in Apache2 to use .htaccess files for security using one of the following commands:
+* * * _sudo vim /etc/apache2/apache2.conf_
+* * * _sudo nano /etc/apache2/apache2.conf_
+* * * * Under the directory /var/www/, replace "AllowOverride None" with "AllowOverride All"
 * * 
 * Configure hosts, IP addresses, and other network information accordingly with an IP under .11.
 * Join blog01 to the AD domain.
