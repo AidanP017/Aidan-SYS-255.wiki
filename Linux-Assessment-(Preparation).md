@@ -33,8 +33,11 @@
 * * * Establish a server name, superuser name, password, and the type of wiki that it will be recognized as.
 * * Delete the install.php file after finishing configuring Dokuwiki using the following command:
 * * * _sudo rm /var/www/dokuwiki/install.php_
-* * 
+__________________________________________________________________________________
 * Configure hosts, IP addresses, and other network information accordingly with an IP under .11.
+__________________________________________________________________________________
 * Join blog01 to the AD domain.
+__________________________________________________________________________________
 * Install the HTTP server.
+__________________________________________________________________________________
 * Perform a blog with the AD account.
