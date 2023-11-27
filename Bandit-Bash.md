@@ -1,6 +1,6 @@
 **Overview**
 
-To be added.
+In this lab, we played through the Bandit Overthewire game to use appropriate commands and practices in order to complete system tasks and access later levels.
 
 **Creating and Running datetime.cmd**
 
