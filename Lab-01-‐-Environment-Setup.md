@@ -20,12 +20,12 @@ In this lab, we utilized the vSphere application through the Champlain network t
 
 **pfSense** - According to zenarmor.com, pfSense is an operational system that acts as a free open source firewall and router for physical computers and virtual machines. pfSense also provides a plethora of features that allow for further expandability as well as less potential security vulnerabilities to arise. Today, pfSense is used all across the globe for trustworthy and heavy-duty firewall security in cloud systems.
 
-[Source: https://www.zenarmor.com/docs/network-security-tutorials/pfsense]
+[Source](https://www.zenarmor.com/docs/network-security-tutorials/pfsense)
 
 **RFC 1918 Network** - According to techtarget.com, RFC 1918 refers to "Address Allocation for Private Internets", which identifies the methods in which private IP addresses are assigned on TCP/IP networks. In addition, RFC 1918 expands the usable number of IP addresses that are available for IPv4 connectivity as well as prevents public IP addresses from exhaustion prior to IPv6 connectivity being adopted.
 
-[Source: https://www.techtarget.com/whatis/definition/RFC-1918#:~:text=RFC%201918%20was%20used%20to,10.0.]
+[Source](https://www.techtarget.com/whatis/definition/RFC-1918#:~:text=RFC%201918%20was%20used%20to,10.0.)
 
 **Azure Firewall** - According to aviatrix.com, the Azure Firewall is a cloud-based network security service that protects virtual networks. At the same time, the Azure Firewall can create and log policies regarding application and network connectivity as well as enable outside firewalls to identify traffic originating from a virtual network.
 
-[Source: https://aviatrix.com/learn-center/cloud-security/azure-firewall/]
+[Source](https://aviatrix.com/learn-center/cloud-security/azure-firewall/)
