@@ -91,7 +91,7 @@ To change the default welcome page for the Apache web server, take the following
 * Restart httpd.
 * * _systemctl restart httpd_
 * Create a new HTML file called _index.html_ within the _/var/www/html/ directory to replace the welcome page for the server.
-* * In my case, _echo "<h1>Welcome to Aidan's Cyber Web Server</h1>" > /var/www/html/index.html_
+* * In my case, _echo "Welcome to Aidan's Cyber Web Server" > /var/www/html/index.html_
 * In a web browser, go to http://"web server name".
 * * If all went well, you should be able to see the new welcome page with the message that you configured above.
 
