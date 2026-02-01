@@ -69,9 +69,3 @@ This wiki covers System Administration & Network Services I (SYS-255). This cour
 ### Week 10: PowerShell
 
 [Powershell Lab](https://github.com/AidanP017/Aidan-SYS-255/wiki/Powershell-Lab)
-
-### Week 11: Linux Assessment
-No entries were required for this week.
-
-### Week 12: Automation
-No entries were required for this week.
